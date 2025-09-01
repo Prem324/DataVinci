@@ -1,10 +1,10 @@
 const Navbar = () => {
   return (
     <nav className="flex justify-between items-center m-4">
-      <p className="p-2 border-4 border-black-500 rounded-lg">
+      <p className="p-2 border-4 border-black-500 rounded-lg text-md">
         WHICH MANUKA IS FOR ME?
       </p>
-      <ul className="flex justify-between items-center">
+      <ul className="flex gap-20 items-center">
         <li>Shop</li>
         <li>Explore</li>
         <li>
@@ -18,7 +18,7 @@ const Navbar = () => {
         <li>Rewards</li>
         <li>Contact</li>
       </ul>
-      <div className="flex items-center">
+      <div className="flex gap-5 items-center">
         <img
           src="https://res.cloudinary.com/dlakv8a0n/image/upload/v1756703862/DataVinci/Link_1_nfwqv1.png"
           alt="about"
